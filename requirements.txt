@@ -1,0 +1,13 @@
+# Python >= 3.12
+mesa==3.5.1
+solara==1.64.1
+# Mesa's SolaraViz layout (GridDraggable) needs the Vue 2 frontend:
+# ipyvue/ipyvuetify 3.x switch to Vue 3 and the page stays blank.
+ipyvue<2
+ipyvuetify<2
+# Imported by Mesa at startup, but not installed along with it
+networkx
+altair
+matplotlib
+pandas
+seaborn
